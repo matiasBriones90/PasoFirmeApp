@@ -50,7 +50,7 @@
             <Label fx:id="lblImagen" text="La foto es obligatoria" styleClass="texto-secundario"
                    wrapText="true" maxWidth="300"/>
             <Button text="Elegir de la galería" styleClass="boton-galeria" maxWidth="Infinity" onAction="#onGaleria"/>
-            <Button text="Buscar en archivos..." styleClass="boton-secundario" maxWidth="Infinity" onAction="#onArchivo"/>
+            <Button text="Elegir foto del equipo" styleClass="boton-secundario" maxWidth="Infinity" onAction="#onArchivo"/>
         </VBox>
 
         <VBox spacing="10" HBox.hgrow="ALWAYS">
