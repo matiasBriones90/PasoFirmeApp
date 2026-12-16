@@ -112,7 +112,7 @@ public class MainController {
         cbFiltroTipo.valueProperty().addListener((obs, anterior, actual) -> aplicarFiltro());
 
         tabla.getSelectionModel().selectedItemProperty().addListener((obs, anterior, actual) -> mostrarDetalle(actual));
-        tabla.setPlaceholder(new Label("No hay zapatillas para mostrar."));
+        tabla.setPlaceholder(new Label("No se encontraron zapatillas."));
         redondear(imgDetalle, 18);
         mostrarDetalle(null);
     }
