@@ -57,7 +57,7 @@
                     <Label fx:id="lblDeportivas" text="0" styleClass="resumen-valor"/>
                 </VBox>
                 <VBox styleClass="resumen" HBox.hgrow="ALWAYS">
-                    <Label text="Suma de precios finales" styleClass="resumen-titulo"/>
+                    <Label text="Total de precios finales" styleClass="resumen-titulo"/>
                     <Label fx:id="lblTotal" text="\$0" styleClass="resumen-valor, resumen-total"/>
                 </VBox>
             </HBox>
