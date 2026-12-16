@@ -71,7 +71,7 @@
                            styleClass="solo-lectura" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
                 <Label text="Talla" styleClass="campo-etiqueta" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
                 <Label text="Precio base" styleClass="campo-etiqueta" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
-                <TextField fx:id="txtTalla" promptText="34 a 46" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtTalla" promptText="Ej. 38 (34 a 46)" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
                 <TextField fx:id="txtPrecioBase" promptText="15000 a 250000" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
             </GridPane>
 
