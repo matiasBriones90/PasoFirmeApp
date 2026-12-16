@@ -72,7 +72,7 @@
                         <Region HBox.hgrow="ALWAYS"/>
                         <ComboBox fx:id="cbFiltroTipo" prefWidth="130"/>
                         <TextField fx:id="txtBuscar" promptText="Buscar por código, cliente o RUT" prefWidth="250"/>
-                        <Button text="Nueva zapatilla" styleClass="boton-primario" onAction="#onNueva"/>
+                      <Button text="Agregar zapatilla" styleClass="boton-primario" onAction="#onNueva"/>
                     </HBox>
                     <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
                         <columns>
