@@ -1,0 +1,553 @@
+.root {
+    -pf-barra: #8e1b2b;
+    -pf-acento: #c22a3c;
+    -pf-acento-oscuro: #9f2030;
+    -pf-acento-suave: #F4D9E1;
+    -pf-fondo: #f3f0f0;
+    -pf-borde: #ddd5d6;
+    -pf-texto: #222b33;
+    -pf-texto-suave: #66707a;
+    -pf-rojo: #b83a2e;
+    -pf-verde: #2d7a4f;
+
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.label, .check-box, .radio-button {
+    -fx-text-fill: -pf-texto;
+}
+
+.raiz {
+    -fx-background-color: -pf-fondo;
+}
+
+.barra {
+    -fx-background-color: -pf-barra;
+    -fx-padding: 8 20 8 16;
+    -fx-border-color: transparent transparent #6e1421 transparent;
+    -fx-border-width: 0 0 3 0;
+}
+
+.marca-nombre {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.nav {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f3d9dc;
+    -fx-font-size: 13px;
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.nav:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: white;
+}
+
+.resumen {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde -pf-borde -pf-borde -pf-acento;
+    -fx-border-width: 1 1 1 4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(80, 20, 30, 0.06), 8, 0, 0, 2);
+    -fx-padding: 10 14 10 14;
+}
+
+.resumen-titulo {
+    -fx-text-fill: -pf-texto-suave;
+    -fx-font-size: 14px;
+}
+
+.resumen-valor {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.resumen-total {
+    -fx-text-fill: -pf-verde;
+}
+
+.pagina-titulo {
+    -fx-text-fill: -pf-barra;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+
+.texto-secundario {
+    -fx-text-fill: -pf-texto-suave;
+    -fx-font-size: 12px;
+}
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(80, 20, 30, 0.06), 8, 0, 0, 2);
+}
+
+.tarjeta-titulo {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.ficha-scroll,
+.ficha-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.marco-imagen {
+    -fx-background-color: #f4f5f6;
+    -fx-border-color: -pf-borde;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.marco-icono {
+    -fx-fill: #b4bbc3;
+    -fx-scale-x: 1.5;
+    -fx-scale-y: 1.5;
+}
+
+.marco-vacio {
+    -fx-text-fill: #69737D;
+    -fx-font-size: 12px;
+}
+
+.detalle-nombre {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.aviso {
+    -fx-background-color: #e5f2ea;
+    -fx-text-fill: #23603e;
+    -fx-padding: 6 8 6 8;
+    -fx-font-size: 12px;
+}
+
+.dato-nombre {
+    -fx-text-fill: -pf-texto-suave;
+}
+
+.dato-valor {
+    -fx-font-weight: bold;
+}
+
+.dato-precio {
+    -fx-text-fill: -pf-verde;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.dato-valor.chip-reservada {
+    -fx-text-fill: #9a6a00;
+}
+
+.dato-valor.chip-pagada {
+    -fx-text-fill: #24589f;
+}
+
+.dato-valor.chip-entregada {
+    -fx-text-fill: -pf-verde;
+}
+
+.seccion-titulo {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.mensaje {
+    -fx-text-fill: -pf-texto-suave;
+    -fx-font-size: 12px;
+}
+
+.campo-etiqueta {
+    -fx-text-fill: -pf-texto-suave;
+    -fx-font-size: 12px;
+    -fx-padding: 4 0 0 0;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+}
+
+.text-field {
+    -fx-padding: 6 8 6 8;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: -pf-acento;
+}
+
+.text-field:disabled, .combo-box:disabled, .check-box:disabled {
+    -fx-opacity: 0.5;
+}
+
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: -pf-acento-suave;
+    -fx-text-fill: -pf-texto;
+}
+
+.check-box:selected .box {
+    -fx-background-color: -pf-acento;
+    -fx-border-color: -pf-acento;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: -pf-acento;
+}
+
+.button {
+    -fx-background-color: white;
+    -fx-border-color: #b9c0c8;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-text-fill: -pf-texto;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #F2ECEE;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.boton-grande {
+    -fx-padding: 8 18 8 18;
+}
+
+.boton-primario {
+    -fx-background-color: -pf-acento;
+    -fx-border-color: -pf-acento;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.boton-primario:hover {
+    -fx-background-color: -pf-acento-oscuro;
+}
+
+.boton-peligro {
+    -fx-text-fill: -pf-rojo;
+    -fx-border-color: #dcb2ad;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #fbefed;
+}
+
+.boton-galeria {
+    -fx-background-color: -pf-barra;
+    -fx-border-color: -pf-barra;
+    -fx-text-fill: white;
+}
+
+.boton-galeria:hover {
+    -fx-background-color: #6e1421;
+}
+
+.table-view {
+    -fx-border-color: -pf-borde;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f3f4f6;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #dde1e5 transparent;
+    -fx-size: 32;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #eceef1 transparent;
+    -fx-cell-size: 56;
+}
+
+.table-row-cell.fila-reservada {
+    -fx-background-color: #fffaf0;
+}
+
+.table-row-cell.fila-pagada {
+    -fx-background-color: #f2f7fd;
+}
+
+.table-row-cell.fila-entregada {
+    -fx-background-color: #f1f8f3;
+}
+
+.table-row-cell.fila-entregada .table-cell {
+    -fx-text-fill: #59616B;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: -pf-acento-suave;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: -pf-texto;
+}
+
+.table-cell {
+    -fx-padding: 0 8 0 8;
+    -fx-alignment: center-left;
+}
+
+.table-cell.col-centro,
+.column-header.col-centro .label {
+    -fx-alignment: center;
+}
+
+.table-cell.col-precio,
+.column-header.col-precio .label {
+    -fx-alignment: center-right;
+}
+
+.table-cell.col-precio {
+    -fx-font-weight: bold;
+}
+
+.chip {
+    -fx-padding: 2 8 2 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 12px;
+}
+
+.chip-normal,
+.chip-deportiva {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+    -fx-font-size: 13px;
+}
+
+.chip-reservada {
+    -fx-background-color: #f8e7bf;
+    -fx-text-fill: #6f4c00;
+}
+
+.chip-pagada {
+    -fx-background-color: #d6e5f8;
+    -fx-text-fill: #1d4a85;
+}
+
+.chip-entregada {
+    -fx-background-color: #d5ecdd;
+    -fx-text-fill: #1f5a37;
+}
+
+.formulario {
+    -fx-background-color: -pf-fondo;
+}
+
+.formulario-cabecera {
+    -fx-background-color: -pf-barra;
+    -fx-padding: 14 20 14 20;
+}
+
+.formulario-titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.formulario-sub {
+    -fx-text-fill: #f0cfd3;
+    -fx-font-size: 12px;
+}
+
+.formulario-cuerpo {
+    -fx-padding: 16 20 14 20;
+}
+
+.formulario-pie {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde transparent transparent transparent;
+    -fx-padding: 10 20 10 20;
+}
+
+.modo {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-text-fill: white;
+    -fx-padding: 2 8 2 8;
+    -fx-background-radius: 3;
+    -fx-font-size: 12px;
+}
+
+.modo-edicion {
+    -fx-background-color: -pf-acento;
+}
+
+.grupo-tipo {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 10;
+}
+
+.galeria {
+    -fx-background-color: -pf-fondo;
+}
+
+.galeria-cabecera {
+    -fx-background-color: -pf-barra;
+    -fx-padding: 14 18 14 18;
+}
+
+.galeria-titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.galeria-subtitulo {
+    -fx-text-fill: #f0cfd3;
+    -fx-font-size: 12px;
+}
+
+.pestanas {
+    -fx-spacing: 4;
+}
+
+.pestana {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-text-fill: white;
+    -fx-padding: 5 14 5 14;
+    -fx-cursor: hand;
+}
+
+.pestana:selected {
+    -fx-background-color: white;
+    -fx-text-fill: -pf-barra;
+    -fx-font-weight: bold;
+}
+
+.galeria-scroll,
+.galeria-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.galeria-mosaico {
+    -fx-background-color: transparent;
+}
+
+.galeria-tarjeta {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 8;
+    -fx-cursor: hand;
+}
+
+.galeria-tarjeta:hover {
+    -fx-border-color: #e3a1a9;
+}
+
+.galeria-elegida,
+.galeria-elegida:hover {
+    -fx-border-color: -pf-acento;
+    -fx-background-color: #F9E0E6;
+}
+
+.galeria-nombre {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.galeria-vacia {
+    -fx-text-fill: -pf-texto-suave;
+    -fx-padding: 40;
+}
+
+.galeria-pie {
+    -fx-background-color: white;
+    -fx-border-color: -pf-borde transparent transparent transparent;
+    -fx-padding: 10 18 10 18;
+}
+
+.dialog-pane > .header-panel .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f7eff0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: -pf-barra;
+}
+
+.button.boton-primario {
+    -fx-padding: 7 16 7 16;
+}
+
+.text-field.solo-lectura {
+    -fx-background-color: #f6f1f2;
+    -fx-text-fill: -pf-texto;
+}
+
+.button.boton-foto {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-border-color: -pf-borde;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-max-width: 32;
+    -fx-max-height: 32;
+    -fx-padding: 0;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -pf-barra;
+}
+
+.button.boton-foto:hover {
+    -fx-background-color: white;
+    -fx-border-color: -pf-acento;
+}
+
+.foto-contador {
+    -fx-background-color: rgba(38, 20, 24, 0.65);
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 2 8 2 8;
+    -fx-font-size: 11px;
+}
