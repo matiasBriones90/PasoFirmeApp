@@ -53,7 +53,7 @@ public abstract class Zapatilla implements Garantizable {
         }
         String buscado = texto.trim().toLowerCase(Locale.ROOT);
         return codigo.toLowerCase(Locale.ROOT).contains(buscado)
-                || cliente.getNombre().toLowerCase(Locale.ROOT).contains(buscado)
+                || getNombreCompleto().toLowerCase(Locale.ROOT).contains(buscado)
                 || cliente.getRut().toLowerCase(Locale.ROOT).contains(buscado);
     }
 
