@@ -555,3 +555,7 @@
 .table-row-cell:filled:hover {
     -fx-border-color: -pf-acento;
 }
+
+.resumen {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0, 0, 3);
+}
