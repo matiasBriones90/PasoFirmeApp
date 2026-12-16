@@ -1,0 +1,44 @@
+name: generar programa
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: programa
+  cancel-in-progress: true
+
+jobs:
+  programa:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: compilar
+        run: mvn -B clean package -DskipTests
+
+      - name: crear programa
+        shell: pwsh
+        run: |
+          Copy-Item -Recurse media target\instalador\media
+          jpackage --type app-image --name PasoFirme --app-version 1.0 --vendor "PasoFirme Zapatillas" --input target\instalador --main-jar pasofirme-1.0.jar --main-class cl.duoc.pasofirme.Launcher --icon icono.ico --dest target\dist
+          Compress-Archive -Path target\dist\PasoFirme -DestinationPath PasoFirme.zip
+
+      - name: publicar programa
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete programa --yes --cleanup-tag 2>$null
+          $global:LASTEXITCODE = 0
+          gh release create programa PasoFirme.zip --target $env:GITHUB_SHA --title "PasoFirme (programa)" --notes "Descomprime PasoFirme.zip y abre PasoFirme.exe"
