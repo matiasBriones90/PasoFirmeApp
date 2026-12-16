@@ -545,7 +545,7 @@
 }
 
 .foto-contador {
-    -fx-background-color: rgba(38, 20, 24, 0.65);
+    -fx-background-color: rgba(38, 20, 24, 0.85);
     -fx-text-fill: white;
     -fx-background-radius: 10;
     -fx-padding: 2 8 2 8;
