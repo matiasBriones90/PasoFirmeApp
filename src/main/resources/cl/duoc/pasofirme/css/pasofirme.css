@@ -551,3 +551,7 @@
     -fx-padding: 2 8 2 8;
     -fx-font-size: 11px;
 }
+
+.table-row-cell:filled:hover {
+    -fx-border-color: -pf-acento;
+}
